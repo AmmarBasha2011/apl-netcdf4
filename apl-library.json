@@ -1,0 +1,20 @@
+{
+  "name": "netcdf4",
+  "package": "netCDF4",
+  "version": "1.0.0",
+  "title": "مكتبة netcdf4 — ملفات البيانات العلمية netCDF للغة APL",
+  "description": "ملفات البيانات العلمية netCDF. كلمات عربية للغة APL تلف حزمة netCDF4.",
+  "entry": "netcdf4_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "netCDF4"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "netcdf4"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-netcdf4"
+}
