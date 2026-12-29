@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة netcdf4 للغة APL
 
 ملفات البيانات العلمية netCDF. كلمات عربية للغة APL تلف حزمة Python الحقيقية `netCDF4`.
